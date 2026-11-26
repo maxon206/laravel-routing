@@ -4,7 +4,7 @@
 
 @section('content')
     <div class="wrap hero">
-        <div class="badge"><span class="dot"></span> Маршрут: /{{ ltrim(request()->path(), '/') }}</div>
+        <div class="badge"><span class="dot"></span> Маршрут: /{{ urldecode(ltrim(request()->path(), '/')) }}</div>
         <h1>{{ $title }}</h1>
         <p class="lead">{{ $text }}</p>
 

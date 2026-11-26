@@ -78,12 +78,12 @@
         <p class="section-sub">Команда показывает метод, адрес, имя и обработчик каждого маршрута.</p>
         <div class="snippet">php artisan route:list --except-vendor
 
-GET|HEAD  /                                home › Closure
-GET|HEAD  about                            Closure
-GET|HEAD  hello/{name?}                    hello › Closure
-GET|HEAD  posts/{post}/comments/{comment}  Closure
-GET|HEAD  posts/{id}                       posts.show › Closure
-GET|HEAD  user/{id}                        user.show › Closure</div>
+GET|HEAD  /                                home › routes/web.php:21
+GET|HEAD  about                            routes/web.php:26
+GET|HEAD  hello/{name?}                    hello › routes/web.php:41
+GET|HEAD  posts/{post}/comments/{comment}  routes/web.php:51
+GET|HEAD  posts/{id}                       posts.show › routes/web.php:60
+GET|HEAD  user/{id}                        user.show › routes/web.php:31</div>
         <p class="note">
             Если адрес не подходит под ограничение <code>whereNumber('id')</code>,
             например <code>/user/abc</code>, Laravel вернёт ошибку <b>404</b>.
